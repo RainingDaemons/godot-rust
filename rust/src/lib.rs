@@ -5,4 +5,5 @@ struct MyExtension;
 #[gdextension]
 unsafe impl ExtensionLibrary for MyExtension {}
 
-mod player;
+mod player2d;
+mod player3d;

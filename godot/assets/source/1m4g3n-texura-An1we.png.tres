@@ -1,0 +1,10 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://e556bdlsjlhx"]
+
+[ext_resource type="Texture2D" uid="uid://5upemuciknym" path="res://assets/textures/anime_character_textures.png" id="1_xnnpb"]
+
+[resource]
+resource_name = "1m4g3n-texura-An1we.png"
+vertex_color_use_as_albedo = true
+albedo_color = Color(0.9063318, 0.9063318, 0.9063318, 1)
+albedo_texture = ExtResource("1_xnnpb")
+emission_enabled = true

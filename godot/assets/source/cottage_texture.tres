@@ -1,0 +1,10 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://cmemepbb20w7p"]
+
+[ext_resource type="Texture2D" uid="uid://ftg8os5xja7i" path="res://assets/textures/cottage_diffuse.png" id="1_260uo"]
+
+[resource]
+resource_name = "cottage_texture"
+vertex_color_use_as_albedo = true
+albedo_color = Color(0.9063318, 0.9063318, 0.9063318, 1)
+albedo_texture = ExtResource("1_260uo")
+emission_enabled = true

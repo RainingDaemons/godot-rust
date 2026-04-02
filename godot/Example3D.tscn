@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://b1a7j6pj8xmd6"]
+
+[ext_resource type="PackedScene" uid="uid://6t67ygtj0v1j" path="res://assets/source/Anime_character.fbx" id="1_uu6xs"]
+[ext_resource type="PackedScene" uid="uid://dlbr8e1p43vpd" path="res://assets/source/cottage_fbx.fbx" id="2_r0du0"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_uu6xs"]
+
+[sub_resource type="Sky" id="Sky_r0du0"]
+sky_material = SubResource("ProceduralSkyMaterial_uu6xs")
+
+[sub_resource type="Environment" id="Environment_cm0pq"]
+background_mode = 2
+sky = SubResource("Sky_r0du0")
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_uu6xs"]
+
+[node name="Node3D" type="Node3D" unique_id=1521775628]
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=1260665061]
+transform = Transform3D(1, 0, 0, 0, 0.90150046, 0.43277818, 0, -0.43277818, 0.90150046, 169.13562, 141.60893, 183.73369)
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=962448572]
+environment = SubResource("Environment_cm0pq")
+
+[node name="cottage_fbx" parent="." unique_id=2017066723 instance=ExtResource("2_r0du0")]
+transform = Transform3D(9.971299, 0, -0.75709677, 0, 10, 0, 0.75709677, 0, 9.971299, 241.31004, -9.676357, -172.78156)
+
+[node name="Player3D" type="Player3D" parent="." unique_id=1527498493]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Player3D" unique_id=955321301]
+shape = SubResource("CapsuleShape3D_uu6xs")
+
+[node name="Pivot" type="Node3D" parent="Player3D" unique_id=1996441786]
+
+[node name="Anime_character" parent="Player3D/Pivot" unique_id=1702725477 instance=ExtResource("1_uu6xs")]
+transform = Transform3D(0.1, 0, 0, 0, 0.1, 0, 0, 0, 0.1, 0, 0, 0)

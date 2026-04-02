@@ -1,19 +1,16 @@
 use godot::classes::Input;
 use godot::prelude::*;
-use godot::classes::Sprite2D;
-use godot::classes::ISprite2D;
+use godot::classes::{Sprite2D, ISprite2D};
 
 #[derive(GodotClass)]
 #[class(base=Sprite2D)]
-struct Player {
+struct Player2D {
     base: Base<Sprite2D>
 }
 
 #[godot_api]
-impl ISprite2D for Player {
+impl ISprite2D for Player2D {
     fn init(base: Base<Sprite2D>) -> Self {
-        godot_print!("Hello world from Rust Godot!"); // Prints to the Godot console
-        
         Self {base}
     }
 
